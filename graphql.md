@@ -5,3 +5,4 @@
 [The Fullstack Tutorial for GraphQL](https://www.howtographql.com/)
 [Launchpad](https://launchpad.graphql.com/new)
 [Schemas and Types](https://graphql.org/learn/schema/)
+[Intro to GraphQL](https://blog.apollographql.com/the-basics-of-graphql-in-5-links-9e1dc4cac055)
