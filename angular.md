@@ -1,3 +1,3 @@
-#Angular
+# Angular
 
-[Angular Style Guide](https://johnpapa.net/angular-style-guide/)
+- [Angular Style Guide](https://johnpapa.net/angular-style-guide/)

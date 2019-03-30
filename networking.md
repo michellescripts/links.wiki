@@ -1,4 +1,5 @@
-#Networking
+# Networking
 
-##DNS
-[HowDNSWorks](https://howdns.works/ep1/)
+## DNS
+
+- [HowDNSWorks](https://howdns.works/ep1/)
