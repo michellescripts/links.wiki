@@ -12,3 +12,4 @@ Welcome to the links wiki!
 [APIs](https://github.com/michellescripts/links/wiki/apis)
 [Data Visualization](https://github.com/michellescripts/links/wiki/dataviz)
 [Go Lang](https://github.com/michellescripts/links/wiki/go)
+[OAuth](https://github.com/michellescripts/links/wiki/oauth)
