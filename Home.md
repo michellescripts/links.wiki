@@ -10,3 +10,5 @@ Welcome to the links wiki!
 [Kata Sites](https://github.com/michellescripts/links/wiki/kata-sites)
 [VIM](https://github.com/michellescripts/links/wiki/vim)
 [APIs](https://github.com/michellescripts/links/wiki/apis)
+[Data Visualization](https://github.com/michellescripts/links/wiki/dataviz)
+[Go Lang](https://github.com/michellescripts/links/wiki/go)
