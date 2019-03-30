@@ -5,7 +5,7 @@ Welcome to the links wiki!
 [html & css](https://github.com/michellescripts/links/wiki/html-css)
 [JavaScript](https://github.com/michellescripts/links/wiki/javascript)
 [Validators](https://github.com/michellescripts/links/wiki/validators)
-[React Libraries](https://github.com/michellescripts/links/wiki/react-libraries)
+[React & React Libraries](https://github.com/michellescripts/links/wiki/react)
 [Code Formatters](https://github.com/michellescripts/links/wiki/code-formatters)
 [Kata Sites](https://github.com/michellescripts/links/wiki/kata-sites)
 [VIM](https://github.com/michellescripts/links/wiki/vim)
